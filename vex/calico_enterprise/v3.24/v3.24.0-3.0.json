@@ -1,0 +1,1216 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "merged-vex-f053d1847c88a07dd209a3df3b8d350b999b0b4d7ade82431c4b7ca20a128f57",
+  "author": "Tigera security team",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2005-2541"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:45.527981Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A090967bbaac9d8639c0b8fba8476c6847231402ed3231982689b639095986d3b"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:03.503466Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3A5ee65ae5e32636edb75e103971f96410f121263f8dfd1ee4f773ff819fdbb8e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:18.334526Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Af41d81a95ce0db70eb6b729c73c3c6d6404e68b3c1f0ae4cce78fa40aad837e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:38:52.468623Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluent-bit@sha256%3A20cfdb4f369f50e2e22c7a942c4c2341591e7cd7ebf332fbdcc7e951a0ac7afc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:07.585883Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Aad403f698c23cffbe7b626bee632ba5efca2e601c6d220828fceb79a32f8737d"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:40.572616Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:42:57.854901Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator@sha256%3Ac9120934806f293629e207e872fb0a220f8d714701662f127e0e06354afa92a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:07.090168Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator-cloud@sha256%3A6c28b159ec4405cc05b1ff9925b456cdcf80583d37cde6d5b58fe29555ab64e4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:37.84739Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A090967bbaac9d8639c0b8fba8476c6847231402ed3231982689b639095986d3b"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:05.613531Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3A5ee65ae5e32636edb75e103971f96410f121263f8dfd1ee4f773ff819fdbb8e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:20.563598Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Af41d81a95ce0db70eb6b729c73c3c6d6404e68b3c1f0ae4cce78fa40aad837e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:38:54.127615Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluent-bit@sha256%3A20cfdb4f369f50e2e22c7a942c4c2341591e7cd7ebf332fbdcc7e951a0ac7afc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:09.630963Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Aad403f698c23cffbe7b626bee632ba5efca2e601c6d220828fceb79a32f8737d"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:42.302628Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:42:59.991192Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator@sha256%3Ac9120934806f293629e207e872fb0a220f8d714701662f127e0e06354afa92a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:09.56443Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator-cloud@sha256%3A6c28b159ec4405cc05b1ff9925b456cdcf80583d37cde6d5b58fe29555ab64e4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:39.974229Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2025-64118",
+        "aliases": [
+          "GHSA-29xp-372q-xqph"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:46.973062Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107496"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:35.065585Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-115819"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:16.284067Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-121757"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:18.106049Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-124851"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:33.077516Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125709"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:22.165299Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140006",
+        "aliases": [
+          "GHSA-c859-jr93-m5j4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:08.171462Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140007",
+        "aliases": [
+          "GHSA-hqmv-qgp3-jx75"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:10.18646Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140008",
+        "aliases": [
+          "GHSA-cf2h-pxjq-68xw"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:05.997829Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140009",
+        "aliases": [
+          "GHSA-37g9-w4hg-h9qr"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:47.100431Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140234",
+        "aliases": [
+          "GHSA-wpwg-r92p-fjjh"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:12.06046Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140235",
+        "aliases": [
+          "GHSA-rgjp-p5j7-w36x"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:14.024435Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140236",
+        "aliases": [
+          "GHSA-qv2w-fc3h-pm27"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:15.840015Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140237",
+        "aliases": [
+          "GHSA-p96f-8xj2-g85p"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:45.283919Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140238",
+        "aliases": [
+          "GHSA-mpg7-vg3p-wc3m"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:17.800617Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140239",
+        "aliases": [
+          "GHSA-ffhw-4r4q-5cwv"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:19.884958Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140240",
+        "aliases": [
+          "GHSA-7c32-79xj-j3jp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:22.169758Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140241",
+        "aliases": [
+          "GHSA-72fp-85cc-g945"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:24.290975Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140242",
+        "aliases": [
+          "GHSA-ph3c-p786-j4rp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:26.252705Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140244",
+        "aliases": [
+          "GHSA-mhqm-9wj8-w7r4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:28.273432Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140245",
+        "aliases": [
+          "GHSA-jmj2-9c5q-vw73"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:30.177025Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140246",
+        "aliases": [
+          "GHSA-hqgx-p3r3-2cfg"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:31.901912Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140247",
+        "aliases": [
+          "GHSA-gvrf-jx37-rjv5"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:33.928301Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140248",
+        "aliases": [
+          "GHSA-6wwr-g865-f46r"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:35.884773Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140249",
+        "aliases": [
+          "GHSA-4pf9-5fpx-xmr6"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:37.695948Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140250",
+        "aliases": [
+          "GHSA-3wwj-8j6r-q339"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:39.580446Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140251",
+        "aliases": [
+          "GHSA-98v3-7xjr-fg83"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:41.466782Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-140252",
+        "aliases": [
+          "GHSA-25mm-r35j-6hgm"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3Ab6326fe3c428f8d1aefac14057a6974e6b912dcee2caf63ab6af01ec36020e95"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release. in upstream Kibana at the time of release, and it will be patched when the fix is available.",
+      "timestamp": "2026-12-02T19:41:43.404947Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-15059"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:42.687941Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18238"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:24.479924Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18313"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:26.423838Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-27456"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:56.058685Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-31911"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:27.868099Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-31912"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:29.576894Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-33056",
+        "aliases": [
+          "GHSA-j4xf-2g29-59ph"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:48.857383Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-4105",
+        "aliases": [
+          "GHSA-vx8h-4prv-g744"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:43.625581Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A090967bbaac9d8639c0b8fba8476c6847231402ed3231982689b639095986d3b"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:07.669167Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3A5ee65ae5e32636edb75e103971f96410f121263f8dfd1ee4f773ff819fdbb8e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:22.819675Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Af41d81a95ce0db70eb6b729c73c3c6d6404e68b3c1f0ae4cce78fa40aad837e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:38:56.023841Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluent-bit@sha256%3A20cfdb4f369f50e2e22c7a942c4c2341591e7cd7ebf332fbdcc7e951a0ac7afc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:11.75383Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Aad403f698c23cffbe7b626bee632ba5efca2e601c6d220828fceb79a32f8737d"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:44.204871Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:02.30127Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator@sha256%3Ac9120934806f293629e207e872fb0a220f8d714701662f127e0e06354afa92a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:12.535411Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator-cloud@sha256%3A6c28b159ec4405cc05b1ff9925b456cdcf80583d37cde6d5b58fe29555ab64e4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:41.840074Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A090967bbaac9d8639c0b8fba8476c6847231402ed3231982689b639095986d3b"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:09.739203Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3A5ee65ae5e32636edb75e103971f96410f121263f8dfd1ee4f773ff819fdbb8e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:37:24.59093Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Af41d81a95ce0db70eb6b729c73c3c6d6404e68b3c1f0ae4cce78fa40aad837e2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:38:58.266884Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluent-bit@sha256%3A20cfdb4f369f50e2e22c7a942c4c2341591e7cd7ebf332fbdcc7e951a0ac7afc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:13.806294Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Aad403f698c23cffbe7b626bee632ba5efca2e601c6d220828fceb79a32f8737d"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:39:45.908758Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:04.290296Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator@sha256%3Ac9120934806f293629e207e872fb0a220f8d714701662f127e0e06354afa92a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:18.612043Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator-cloud@sha256%3A6c28b159ec4405cc05b1ff9925b456cdcf80583d37cde6d5b58fe29555ab64e4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.24.0-ep3 is not affected.",
+      "timestamp": "2026-12-02T19:43:43.713274Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42250"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:12.185407Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-53655",
+        "aliases": [
+          "GHSA-vmf3-w455-68vh"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:50.837044Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-56391"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:14.244207Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5958"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:40.701732Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59871",
+        "aliases": [
+          "GHSA-w8wr-v893-vjvp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:52.564018Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-59875",
+        "aliases": [
+          "GHSA-gvwx-54wh-qm9j"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:54.061529Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-6244"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:31.360606Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84243"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:20.13969Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84786"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:36.919256Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95690"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3A348ff305f572ca0e5a11a53e5a20d68038dc029b1af92a99c6208a960e3f39d9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-12-02T19:42:38.792419Z"
+    }
+  ],
+  "timestamp": "2026-12-02T19:43:43Z"
+}
