@@ -1,0 +1,3834 @@
+{
+  "@context": "https://openvex.dev/ns/v0.2.0",
+  "@id": "merged-vex-fcf4397e46a9b883cec5adb8b77344df55ad0ac67e80455b4c5f0d9ae1725943",
+  "author": "Tigera security team",
+  "version": 1,
+  "statements": [
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:43:42.456362Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:01.338569Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:30.745747Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:47.127848Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:45:47.019224Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:45:59.969302Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3Af751556cf4e6aa53f07291e7c076eb86d50119e4fd08c4167ecc9ff93d00cca9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:13.09603Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:37.094719Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/es-gateway@sha256%3A0ec2bcdb91d6f5cfca510c2774f6ca22229b4601e1e3d4ea7de448388db5e2ed"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:48.711899Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:50:35.303236Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ingress-collector@sha256%3A57efd983cedb218ea1c34e68bfbda1da0df7256512d67e0c7bb4e554549b12f8"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:51:09.846964Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-admission-controller@sha256%3A36d62e44ee5a682f5b0ccae0b11313f80f33702007c6158e5aadd31d522a95e1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:17.214328Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:34.213912Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:01.268614Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:47.487431Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2023-41378",
+        "aliases": [
+          "GHSA-5r5h-q934-cccp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:57:31.897485Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:43:44.630534Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:03.524776Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:33.692516Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:49.333823Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:45:49.560467Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:46:02.317893Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3Af751556cf4e6aa53f07291e7c076eb86d50119e4fd08c4167ecc9ff93d00cca9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:15.134017Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:39.102113Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/es-gateway@sha256%3A0ec2bcdb91d6f5cfca510c2774f6ca22229b4601e1e3d4ea7de448388db5e2ed"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:50.667925Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:50:37.151342Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ingress-collector@sha256%3A57efd983cedb218ea1c34e68bfbda1da0df7256512d67e0c7bb4e554549b12f8"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:51:11.399271Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-admission-controller@sha256%3A36d62e44ee5a682f5b0ccae0b11313f80f33702007c6158e5aadd31d522a95e1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:19.118463Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:35.982203Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:03.23347Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:49.194951Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-33522",
+        "aliases": [
+          "GHSA-6362-gv4m-53ww"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:57:33.352096Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2024-53382",
+        "aliases": [
+          "GHSA-x7hr-w5r2-h6wg"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:09.562113Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-102554",
+        "aliases": [
+          "GHSA-xxph-c9ww-hj94"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:29.00484Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-104872",
+        "aliases": [
+          "GHSA-qqmp-wf37-98f9"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:18.199797Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-107496"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:24.82377Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110180",
+        "aliases": [
+          "GHSA-wjr9-j795-jxcr"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:30.597122Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-110306",
+        "aliases": [
+          "GHSA-w74x-v6f9-j3xg"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:32.417366Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-115819"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:08.537446Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116576",
+        "aliases": [
+          "GHSA-3f7j-7jwc-fxfj"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:11.713979Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116585",
+        "aliases": [
+          "GHSA-4w3g-jfj2-cw2q"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:36.34482Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116586",
+        "aliases": [
+          "GHSA-vvm8-gf78-28g4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:38.387288Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116587",
+        "aliases": [
+          "GHSA-mgcc-cww5-fp2q"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-install-cni@sha256%3Adc2555959a9c153c267cc4a301ec814902915aa09169a61c81c28369707b22fd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:11.081521Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116587",
+        "aliases": [
+          "GHSA-mgcc-cww5-fp2q"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-pilot@sha256%3Ae2ac15bf6e1abe07bc004f913a472dcd12453e133f2e18f011934867010fe148"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:19.436294Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116587",
+        "aliases": [
+          "GHSA-mgcc-cww5-fp2q"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-proxyv2@sha256%3Ad7d76c5a08fa80bae8abffb7e6338ab142ad12208b205dcfd625bac43abc50fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:38.097399Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116587",
+        "aliases": [
+          "GHSA-mgcc-cww5-fp2q"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:34.272947Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-116674",
+        "aliases": [
+          "GHSA-7648-jmwf-vw7j"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:13.834324Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118259",
+        "aliases": [
+          "GHSA-ccrj-gw8r-854m"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:30.794802Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118664",
+        "aliases": [
+          "GHSA-qr28-fpjm-wq7f"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:28.445147Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118764",
+        "aliases": [
+          "GHSA-g3hv-75wg-m249"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:38.234193Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118772",
+        "aliases": [
+          "GHSA-4528-x5fx-h6hg"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:36.0697Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118773",
+        "aliases": [
+          "GHSA-3g3m-2fjr-6pw4"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:34.352347Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118777",
+        "aliases": [
+          "GHSA-6wvx-3r32-xmcg"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:56.003967Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118778",
+        "aliases": [
+          "GHSA-525v-9gp9-w22h"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:58.32811Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118779",
+        "aliases": [
+          "GHSA-7wch-p9px-956x"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:40.05189Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-118782",
+        "aliases": [
+          "GHSA-jc66-7q78-782g"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:42.677068Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119186",
+        "aliases": [
+          "GHSA-5cwg-6vw7-rj6p"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:00.289922Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119187",
+        "aliases": [
+          "GHSA-hqq3-7jhf-c5jx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:44.729131Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119188",
+        "aliases": [
+          "GHSA-8hrf-8g6f-7xwp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:46.609956Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119189",
+        "aliases": [
+          "GHSA-h46v-rmh6-fq4f"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:02.110866Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119190",
+        "aliases": [
+          "GHSA-5x38-2vff-x55p"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:48.716135Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119191",
+        "aliases": [
+          "GHSA-rhr8-3pm8-cq29"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:50.543721Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119192",
+        "aliases": [
+          "GHSA-6qrw-m8cv-hcxf"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:52.276648Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119202",
+        "aliases": [
+          "GHSA-8494-f6mr-cjpv"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:16.326964Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:43:40.246754Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:43:58.884869Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoctl@sha256%3Af2b58b513a0a99969642332b63ef98ba61b8bfcb325d2c4f8b21fccec1e37e6b"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:20.600265Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:28.584469Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:58.313372Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:45:40.468553Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:45:57.52377Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoq@sha256%3Afe3a0ed13e967f921058007175cbdb0d1ee69b41fe5ad5cc243bbdca7720c7b1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:23.492169Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-server@sha256%3Ad205654f3171bc995284b8109d23e940235acf44667191542385ead1c5e98342"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:37.633639Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-controller@sha256%3A458389e832ab0f5139799b68105ce104d2af4c953fcf26b84a9f7122fca6c8c7"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:57.296282Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-snapshotter@sha256%3A1c0b5e0f3bd27011a12481061efea253f1625f09b2698d47646d9e54e983e005"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:47:29.823342Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-reporter@sha256%3A351c1e3b168015dc22733857140b92e6ac118434e46d518d1fd7cc2becf88b5f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:03.043202Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-benchmarker@sha256%3A867ac881aa162129946273a83bc957cd473fde73627adb042be2d17fb3f5a199"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:32.346587Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/deep-packet-inspection@sha256%3Ab62c11c6703f71c3c79be324b8a37f3bd34fc3304fd40f4ac8e22812056accb8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:05.887024Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ui-apis@sha256%3A1fd983a0096c619fc0a3edefd8eb59f26266801f2b14f91cacfccce43046def8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:09.951568Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/firewall-integration@sha256%3Afefb0af8be0543cf592760bbe124e6b862ae3414bc398cc67f9e26082551c379"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:20.741409Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:33.435711Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/waf-http-filter@sha256%3A68b7da957be5b5a660e36455fde2ed5126daa5a71c43f006bb3627c2fe0c9352"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:50.863054Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/gateway-l7-collector@sha256%3Aa9d065a8d2244690ceaeb28ad09242cb41a19ea4645f8c128be07faf801ca7e1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:02.375345Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Ad9fd2bd99a35bd15101f19c3ac1e827a8c49f6b30fd8f8530288575b920a9276"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:44.08029Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:32.178585Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/linseed@sha256%3Ad05d1cebae67bbee4bba8c2a43e83c616a507a63802dd46512aa459bbe2e2220"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:53.539784Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/policy-recommendation@sha256%3Abfc45289596818f55994da9d55c5e18cd0add7d61a2c31b71102968a93a719e2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:40.603106Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/queryserver@sha256%3A98fb0fe64c140338ef5948769cb45e5f9114cd50d3430ec5b32a6caea59546d6"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:04.401536Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:29.751759Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-119299",
+        "aliases": [
+          "GHSA-358w-w75h-x6rx"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks-processor@sha256%3Ae62d87b4ae5af5c990a69c61f4e1c4e07b40e6f501f375366f22461aedb31150"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:47.648961Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125109",
+        "aliases": [
+          "GHSA-2j8w-xcrc-x985"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:29.595847Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125110",
+        "aliases": [
+          "GHSA-wvg4-6p58-3gh3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:31.511699Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125111",
+        "aliases": [
+          "GHSA-5v64-555j-wjxm"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:27.713198Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125332",
+        "aliases": [
+          "GHSA-w4xr-hqv8-ch44"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:03.630082Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125333",
+        "aliases": [
+          "GHSA-6cv4-p8m7-4r25"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:05.584977Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125334",
+        "aliases": [
+          "GHSA-j8rw-jp99-435v"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:07.525671Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-125709"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:12.310197Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-126345",
+        "aliases": [
+          "GHSA-5pm8-86m8-9m6r"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:24.707971Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128080",
+        "aliases": [
+          "GHSA-3v2p-hm54-8qcq"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:20.697547Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:43:52.780817Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:10.974994Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoctl@sha256%3Af2b58b513a0a99969642332b63ef98ba61b8bfcb325d2c4f8b21fccec1e37e6b"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:22.594957Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:40.58492Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:45:00.832398Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:45:42.555202Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:10.265944Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoq@sha256%3Afe3a0ed13e967f921058007175cbdb0d1ee69b41fe5ad5cc243bbdca7720c7b1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:25.256115Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-server@sha256%3Ad205654f3171bc995284b8109d23e940235acf44667191542385ead1c5e98342"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:39.658247Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-controller@sha256%3A458389e832ab0f5139799b68105ce104d2af4c953fcf26b84a9f7122fca6c8c7"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:59.717092Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-snapshotter@sha256%3A1c0b5e0f3bd27011a12481061efea253f1625f09b2698d47646d9e54e983e005"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:47:31.875997Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-reporter@sha256%3A351c1e3b168015dc22733857140b92e6ac118434e46d518d1fd7cc2becf88b5f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:05.547561Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-benchmarker@sha256%3A867ac881aa162129946273a83bc957cd473fde73627adb042be2d17fb3f5a199"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:34.87821Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/deep-packet-inspection@sha256%3Ab62c11c6703f71c3c79be324b8a37f3bd34fc3304fd40f4ac8e22812056accb8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:07.984987Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ui-apis@sha256%3A1fd983a0096c619fc0a3edefd8eb59f26266801f2b14f91cacfccce43046def8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:11.658484Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/firewall-integration@sha256%3Afefb0af8be0543cf592760bbe124e6b862ae3414bc398cc67f9e26082551c379"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:22.425429Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/waf-http-filter@sha256%3A68b7da957be5b5a660e36455fde2ed5126daa5a71c43f006bb3627c2fe0c9352"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:53.385839Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/gateway-l7-collector@sha256%3Aa9d065a8d2244690ceaeb28ad09242cb41a19ea4645f8c128be07faf801ca7e1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:04.392739Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Ad9fd2bd99a35bd15101f19c3ac1e827a8c49f6b30fd8f8530288575b920a9276"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:45.951714Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-install-cni@sha256%3Adc2555959a9c153c267cc4a301ec814902915aa09169a61c81c28369707b22fd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:02.454651Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-pilot@sha256%3Ae2ac15bf6e1abe07bc004f913a472dcd12453e133f2e18f011934867010fe148"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:20.810741Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-proxyv2@sha256%3Ad7d76c5a08fa80bae8abffb7e6338ab142ad12208b205dcfd625bac43abc50fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:40.127046Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:42.958438Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/linseed@sha256%3Ad05d1cebae67bbee4bba8c2a43e83c616a507a63802dd46512aa459bbe2e2220"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:55.653814Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:09.048899Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node-driver-registrar@sha256%3Aa31eeb3da1ba0e07122148cccb6b63ac4fd9514b68e685074d0a20ec40c61437"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:26.320471Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/policy-recommendation@sha256%3Abfc45289596818f55994da9d55c5e18cd0add7d61a2c31b71102968a93a719e2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:42.404298Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:55.065913Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/queryserver@sha256%3A98fb0fe64c140338ef5948769cb45e5f9114cd50d3430ec5b32a6caea59546d6"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:06.282016Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/voltron@sha256%3A208e5931bdc3fe75c4721b5ad19cd4e647647edb1200f602006fd245c617edef"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:14.350891Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/guardian@sha256%3A7f578ddd7ea2a8383f282a195529097ed23f32488723cf628824fee432e5a5ee"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:24.762473Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:38.737576Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks-processor@sha256%3Ae62d87b4ae5af5c990a69c61f4e1c4e07b40e6f501f375366f22461aedb31150"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:49.712563Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:40.124715Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-ratelimit@sha256%3A506c7bb155ae4fbf9c85b8584f66e6c85b120dd9612c95b15399c3e0a2adf417"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:53.273222Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-128085",
+        "aliases": [
+          "GHSA-q7gw-24fr-5p69"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus@sha256%3A8427de33d6d049320aa61d8a6a018083918707528efce6a3f8fd44e6a6ba40cb"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:25.554302Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-15059"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:34.703661Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18238"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:14.646687Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-18313"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:17.026982Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-2739",
+        "aliases": [
+          "GHSA-378v-28hj-76wf"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:26.538066Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-27456"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:38.320775Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-31911"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:19.065206Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-31912"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:21.083961Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-4105",
+        "aliases": [
+          "GHSA-vx8h-4prv-g744"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:35.783144Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:43:47.334067Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:06.083165Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:36.355634Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:51.345638Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:45:51.634176Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:46:04.5938Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3Af751556cf4e6aa53f07291e7c076eb86d50119e4fd08c4167ecc9ff93d00cca9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:17.027882Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:41.25733Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/es-gateway@sha256%3A0ec2bcdb91d6f5cfca510c2774f6ca22229b4601e1e3d4ea7de448388db5e2ed"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:52.828521Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:50:39.056007Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ingress-collector@sha256%3A57efd983cedb218ea1c34e68bfbda1da0df7256512d67e0c7bb4e554549b12f8"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:51:13.266281Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-admission-controller@sha256%3A36d62e44ee5a682f5b0ccae0b11313f80f33702007c6158e5aadd31d522a95e1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:20.849483Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:38.323024Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:05.355251Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:51.143622Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41184",
+        "aliases": [
+          "GHSA-9p7w-w5q6-mxj3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:57:35.094915Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:43:50.196262Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:08.571634Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:38.870856Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:44:53.690906Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:45:53.740101Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:46:06.92779Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3Af751556cf4e6aa53f07291e7c076eb86d50119e4fd08c4167ecc9ff93d00cca9"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:19.030802Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:43.081575Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/es-gateway@sha256%3A0ec2bcdb91d6f5cfca510c2774f6ca22229b4601e1e3d4ea7de448388db5e2ed"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:49:54.347178Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:50:41.023686Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ingress-collector@sha256%3A57efd983cedb218ea1c34e68bfbda1da0df7256512d67e0c7bb4e554549b12f8"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:51:15.106124Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-admission-controller@sha256%3A36d62e44ee5a682f5b0ccae0b11313f80f33702007c6158e5aadd31d522a95e1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:22.923058Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:55:40.384599Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:06.925519Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:56:53.180474Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-41185",
+        "aliases": [
+          "GHSA-m67g-87rx-v42c"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "not_affected",
+      "impact_statement": "False positive. Fixed in Calico Enterprise v3.22.3 and later. Calico Enterprise v3.23.5 is not affected.",
+      "timestamp": "2026-11-27T20:57:36.959023Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-42250"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:03.984402Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-45819",
+        "aliases": [
+          "GHSA-w5vr-8v7q-w6rv"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:22.766915Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-49844",
+        "aliases": [
+          "GHSA-qv9r-c865-cp47"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:32.867791Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-56391"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:06.572584Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-5958"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:32.539517Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-6244"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:22.64981Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-77420",
+        "aliases": [
+          "GHSA-5q95-hrpc-m3w3"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:35.101943Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-install-cni@sha256%3Adc2555959a9c153c267cc4a301ec814902915aa09169a61c81c28369707b22fd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:04.548994Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-pilot@sha256%3Ae2ac15bf6e1abe07bc004f913a472dcd12453e133f2e18f011934867010fe148"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:22.752698Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-proxyv2@sha256%3Ad7d76c5a08fa80bae8abffb7e6338ab142ad12208b205dcfd625bac43abc50fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:41.935874Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node-driver-registrar@sha256%3Aa31eeb3da1ba0e07122148cccb6b63ac4fd9514b68e685074d0a20ec40c61437"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:28.354424Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:41.883903Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-ratelimit@sha256%3A506c7bb155ae4fbf9c85b8584f66e6c85b120dd9612c95b15399c3e0a2adf417"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:55.168266Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-78661"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus@sha256%3A8427de33d6d049320aa61d8a6a018083918707528efce6a3f8fd44e6a6ba40cb"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:27.429994Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84243"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:10.288698Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-84786"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:27.406747Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-85393",
+        "aliases": [
+          "GHSA-2g46-22mc-6gwp"
+        ]
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kibana@sha256%3A0f8c9a7868129f498f955902b54df32810e56f61a24e35bf59774d4eaf082ffd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:54:54.081499Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-95690"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "No fix is available at the time of release and will be fixed in a future release.",
+      "timestamp": "2026-11-27T20:45:29.777429Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-install-cni@sha256%3Adc2555959a9c153c267cc4a301ec814902915aa09169a61c81c28369707b22fd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:06.924932Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-pilot@sha256%3Ae2ac15bf6e1abe07bc004f913a472dcd12453e133f2e18f011934867010fe148"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:24.61927Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-proxyv2@sha256%3Ad7d76c5a08fa80bae8abffb7e6338ab142ad12208b205dcfd625bac43abc50fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:44.03168Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node-driver-registrar@sha256%3Aa31eeb3da1ba0e07122148cccb6b63ac4fd9514b68e685074d0a20ec40c61437"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:30.451878Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:43.801534Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-ratelimit@sha256%3A506c7bb155ae4fbf9c85b8584f66e6c85b120dd9612c95b15399c3e0a2adf417"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:57.307758Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97045"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus@sha256%3A8427de33d6d049320aa61d8a6a018083918707528efce6a3f8fd44e6a6ba40cb"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:29.148773Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/operator@sha256%3A8510063889cbab47f3e9793d3d71b6ef68cdc4b55115873fb229184ef22f0a14"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:43:35.813319Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/apiserver@sha256%3A1285a79274aecaf5f1166b89703c2336411c32bd9386fc239af256c5cf289be4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:43:55.518855Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dikastes@sha256%3A7659dd93c8142a1741f066746e498355be80034937a1efdbbcd0bf9c472081fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:13.27268Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoctl@sha256%3Af2b58b513a0a99969642332b63ef98ba61b8bfcb325d2c4f8b21fccec1e37e6b"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:24.696285Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/cni@sha256%3A64f9f802aa42a12113c52c296045155fdd420dd01e097032b2362f6ff77e995f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:42.584508Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/kube-controllers@sha256%3A2ad741a1e093a5d492ea171be6da739b86d58ff2c6e7198eed3fe9eb8dee682c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:44:56.136628Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node@sha256%3Ac3a4833e15fac62f447125a8d5604163e6107bd93857e53f6a2ff88eb1802408"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:45:44.939925Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/typha@sha256%3Abe48e82be0a3da0d8a57a22f573d71ce06e8a30e3360d5b596b1ddfabecb46c4"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:12.618581Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/calicoq@sha256%3Afe3a0ed13e967f921058007175cbdb0d1ee69b41fe5ad5cc243bbdca7720c7b1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:27.387387Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-server@sha256%3Ad205654f3171bc995284b8109d23e940235acf44667191542385ead1c5e98342"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:46:41.578848Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-controller@sha256%3A458389e832ab0f5139799b68105ce104d2af4c953fcf26b84a9f7122fca6c8c7"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:47:02.345482Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-snapshotter@sha256%3A1c0b5e0f3bd27011a12481061efea253f1625f09b2698d47646d9e54e983e005"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:47:34.515988Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-reporter@sha256%3A351c1e3b168015dc22733857140b92e6ac118434e46d518d1fd7cc2becf88b5f"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:07.938118Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/compliance-benchmarker@sha256%3A867ac881aa162129946273a83bc957cd473fde73627adb042be2d17fb3f5a199"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:48:37.269556Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/deep-packet-inspection@sha256%3Ab62c11c6703f71c3c79be324b8a37f3bd34fc3304fd40f4ac8e22812056accb8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:10.03026Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/egress-gateway@sha256%3Af751556cf4e6aa53f07291e7c076eb86d50119e4fd08c4167ecc9ff93d00cca9"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:20.710773Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch-metrics@sha256%3A9734b82dfb61c62452d110f8c76f35f7034ede4bb9c41053871215fecb9d6a20"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:26.044333Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/elasticsearch@sha256%3Aa76378bd6286c8a85373f001e7be262c2173d7c10f8bdbea430026cc05c0c0cc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:44.777166Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/es-gateway@sha256%3A0ec2bcdb91d6f5cfca510c2774f6ca22229b4601e1e3d4ea7de448388db5e2ed"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:49:56.195734Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ui-apis@sha256%3A1fd983a0096c619fc0a3edefd8eb59f26266801f2b14f91cacfccce43046def8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:13.400482Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/firewall-integration@sha256%3Afefb0af8be0543cf592760bbe124e6b862ae3414bc398cc67f9e26082551c379"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:24.66391Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/fluentd@sha256%3A0ab5766d5d1b02ffe302fda6dfdd495183a2f79707cf0b5472290dee93bcb62e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:42.990451Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/waf-http-filter@sha256%3A68b7da957be5b5a660e36455fde2ed5126daa5a71c43f006bb3627c2fe0c9352"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:50:55.141371Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/gateway-l7-collector@sha256%3Aa9d065a8d2244690ceaeb28ad09242cb41a19ea4645f8c128be07faf801ca7e1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:06.743549Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/ingress-collector@sha256%3A57efd983cedb218ea1c34e68bfbda1da0df7256512d67e0c7bb4e554549b12f8"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:17.047139Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-controller@sha256%3Ad9fd2bd99a35bd15101f19c3ac1e827a8c49f6b30fd8f8530288575b920a9276"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:42.040109Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/intrusion-detection-job-installer@sha256%3A04ca5f09a05cbbef09e78397a5282b520b832830f4af92d838ed21e12abf383c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:51:52.410591Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-install-cni@sha256%3Adc2555959a9c153c267cc4a301ec814902915aa09169a61c81c28369707b22fd"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:09.367516Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-pilot@sha256%3Ae2ac15bf6e1abe07bc004f913a472dcd12453e133f2e18f011934867010fe148"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:26.541642Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/istio-proxyv2@sha256%3Ad7d76c5a08fa80bae8abffb7e6338ab142ad12208b205dcfd625bac43abc50fc"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:45.801167Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/key-cert-provisioner@sha256%3A17db5ab7b169b15f0aebf8aa93f2f168494bf02af934cb30c2e17a50ad649b73"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:51.395408Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/test-signer@sha256%3A17db5ab7b169b15f0aebf8aa93f2f168494bf02af934cb30c2e17a50ad649b73"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:52:53.825989Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-admission-controller@sha256%3A36d62e44ee5a682f5b0ccae0b11313f80f33702007c6158e5aadd31d522a95e1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:24.774312Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/l7-collector@sha256%3A9c8d4e770b1924421192776731c20ed1d651c22c1b16bf3911ae14edacac756e"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:29.415427Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/license-agent@sha256%3A8e1d424be4b560c478c5bcc7a9728beacb2f6a643b5802e387869322cb6d983c"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:44.986048Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/linseed@sha256%3Ad05d1cebae67bbee4bba8c2a43e83c616a507a63802dd46512aa459bbe2e2220"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:55:58.064759Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/packetcapture@sha256%3A00099a1ba0e1c5d79583d9ead81564dfed1a5f08c4dc2d59a2b158b59ad37b6a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:11.256412Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/pod2daemon-flexvol@sha256%3A5b0bcdac5b7ada5a95d6b37593893fa48f6443f95d0850acb0cbbb3bdb32c875"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:15.649768Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/csi@sha256%3A371a307ab93e2792df6324a3ecb883fadadf9d666c74f0adce9276fb95be44c0"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:20.562358Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/node-driver-registrar@sha256%3Aa31eeb3da1ba0e07122148cccb6b63ac4fd9514b68e685074d0a20ec40c61437"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:32.103831Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/policy-recommendation@sha256%3Abfc45289596818f55994da9d55c5e18cd0add7d61a2c31b71102968a93a719e2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:44.271004Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-service@sha256%3Ad3ae34a31aac4f0c05cc7c5540ad379401d14a01165f7e2669a93653342d07c1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:56:56.892221Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/queryserver@sha256%3A98fb0fe64c140338ef5948769cb45e5f9114cd50d3430ec5b32a6caea59546d6"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:08.274958Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/voltron@sha256%3A208e5931bdc3fe75c4721b5ad19cd4e647647edb1200f602006fd245c617edef"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:16.4727Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/guardian@sha256%3A7f578ddd7ea2a8383f282a195529097ed23f32488723cf628824fee432e5a5ee"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:26.615829Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks@sha256%3Ad99140a74f0a6000f0f77b07c8ca986ee630413e2406abb0df45202ba91ac6a2"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:40.181992Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/webhooks-processor@sha256%3Ae62d87b4ae5af5c990a69c61f4e1c4e07b40e6f501f375366f22461aedb31150"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:57:51.730029Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/alertmanager@sha256%3A3d1c5d015857fbbc28380d9e5f6123cdccfbc20493d5c7ff7a9065f5b4351a76"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:06.680845Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/dex@sha256%3A819374ee0dc290c24d20755f3c9fda7c045498849664e07d133a61328c60d957"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:14.887113Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/eck-operator@sha256%3Abc18fcc674bb0246675f08369eba457cf5470af8795f50be7c93f04f65f24661"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:22.63362Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-gateway@sha256%3A3b8a6cb5a8847a5376e4a6c2c0eb8df09beeccc0640447ccb72987affd54f09a"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:46.165138Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/envoy-ratelimit@sha256%3A506c7bb155ae4fbf9c85b8584f66e6c85b120dd9612c95b15399c3e0a2adf417"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:58:59.332734Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-operator@sha256%3Ad626480f26e630071f4fca556022973e53e4130fd28b61e0f363ff3a6d043ee1"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:08.158144Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus-config-reloader@sha256%3A2c5bc03265a7bda36434f0b35b31900503cdfa51834182e8a0c1076b32b1d704"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:13.869811Z"
+    },
+    {
+      "vulnerability": {
+        "name": "CVE-2026-97054"
+      },
+      "products": [
+        {
+          "@id": "pkg:oci/prometheus@sha256%3A8427de33d6d049320aa61d8a6a018083918707528efce6a3f8fd44e6a6ba40cb"
+        }
+      ],
+      "status": "under_investigation",
+      "status_notes": "Fix deferred. To be fixed or analyzed in the next release.",
+      "timestamp": "2026-11-27T20:59:30.891557Z"
+    }
+  ],
+  "timestamp": "2026-11-27T20:59:30Z"
+}
